@@ -7,5 +7,4 @@ All Stable GSIs For Samsung Galaxy A series.
 ## Android 14 Versions.
 |Stable|Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|97% might have lag.|ARM64|May 2024|
-|12 May|PixelOS|MisterZtr|[Download](https://github.com/MisterZtr/PixelOS_gsi/releases/tag/v2024.05.12)|[GitHub](https://github.com/MisterZtr/PixelOS_gsi)|ARM64|May 2024|
+|97% might have lag.|12 May|PixelOS|MisterZtr|PixelOS|[Download](https://github.com/MisterZtr/PixelOS_gsi/releases/tag/v2024.05.12)|[GitHub](https://github.com/MisterZtr/PixelOS_gsi)|ARM64|May 2024|
