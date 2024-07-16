@@ -1,1 +1,1 @@
-Welcome to the Stable-Gsis-For-A-series wiki!
+https://github.com/Marcus-J-A/Stable-Gsis-For-A-series/wiki/A-Series-Stable-GSI-list
