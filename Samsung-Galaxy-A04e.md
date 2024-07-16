@@ -5,5 +5,5 @@
 
 Testers: Marcus-J-A
 
-### The Best Supported GSI*
+### The Best Supported GSI
 [Here](https://github.com/MisterZtr/PixelOS_gsi/releases/tag/v2024.05.12)
